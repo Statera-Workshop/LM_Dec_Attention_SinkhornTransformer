@@ -4,8 +4,8 @@ SinkhornTransformer - Attention family, decoder-only byte-level language model, 
 
 ## Status
 
-- Verification level: **Reviewed**
-- Failure class: Experiment Incomplete: not run yet
+- Verification level: **Smoke-Tested**
+- Failure class: Experiment Incomplete: benchmarks not finished
 
 ## Provenance
 
@@ -20,7 +20,13 @@ All models share one protocol: 256-byte vocabulary, dim 512, 6 layers, 8 heads x
 
 ## Results
 
-- No results yet.
+- Parameters: 19.27 M
+- Causality check: pass (largest change of earlier outputs 0.0e+00)
+- Overfit check (4 x 256 bytes): 5.742 -> 0.001 nats, pass
+- LM-02 enwik8 (200M tokens): valid 1.489 / test 1.468 bits per byte
+- LM-02 enwik8 (1B tokens): valid 1.354 / test 1.343 bits per byte
+- Peak GPU memory at length 2048 (batch 1): train 686 MB, inference 104 MB
+- Peak GPU memory at length 8192 (batch 1): train 2716 MB, inference 414 MB
 
 ## Tests
 

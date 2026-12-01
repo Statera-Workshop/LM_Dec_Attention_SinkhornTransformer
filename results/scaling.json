@@ -1,0 +1,83 @@
+{
+ "model": "sinkhorn",
+ "repo": "(new) lucidrains/sinkhorn-transformer",
+ "target_repo": "LM_Dec_Attention_SinkhornTransformer",
+ "category": "Attention",
+ "upstream": "lucidrains/sinkhorn-transformer (MIT)",
+ "unified": [
+  "Sinkhorn sorted block attention, bucket 64, causal; padded to a multiple of 64"
+ ],
+ "torch": "2.5.1+cu124",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "stage": "scaling",
+ "started": "2026-11-30 08:04:07",
+ "smoke": false,
+ "rows": [
+  {
+   "len": 512,
+   "train": {
+    "peak_mb": 187.9,
+    "ms": 13.4,
+    "dtype": "fp32"
+   },
+   "infer": {
+    "peak_mb": 65.0,
+    "ms": 4.9,
+    "dtype": "fp32"
+   }
+  },
+  {
+   "len": 1024,
+   "train": {
+    "peak_mb": 349.6,
+    "ms": 18.4,
+    "dtype": "fp32"
+   },
+   "infer": {
+    "peak_mb": 66.0,
+    "ms": 5.9,
+    "dtype": "fp32"
+   }
+  },
+  {
+   "len": 2048,
+   "train": {
+    "peak_mb": 685.8,
+    "ms": 24.6,
+    "dtype": "fp32"
+   },
+   "infer": {
+    "peak_mb": 104.1,
+    "ms": 8.6,
+    "dtype": "fp32"
+   }
+  },
+  {
+   "len": 4096,
+   "train": {
+    "peak_mb": 1356.2,
+    "ms": 41.1,
+    "dtype": "fp32"
+   },
+   "infer": {
+    "peak_mb": 206.3,
+    "ms": 15.2,
+    "dtype": "fp32"
+   }
+  },
+  {
+   "len": 8192,
+   "train": {
+    "peak_mb": 2715.7,
+    "ms": 88.4,
+    "dtype": "fp32"
+   },
+   "infer": {
+    "peak_mb": 413.9,
+    "ms": 41.6,
+    "dtype": "fp32"
+   }
+  }
+ ],
+ "seconds": 2.5
+}

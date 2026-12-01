@@ -1,0 +1,40 @@
+{
+ "model": "sinkhorn",
+ "repo": "(new) lucidrains/sinkhorn-transformer",
+ "target_repo": "LM_Dec_Attention_SinkhornTransformer",
+ "category": "Attention",
+ "upstream": "lucidrains/sinkhorn-transformer (MIT)",
+ "unified": [
+  "Sinkhorn sorted block attention, bucket 64, causal; padded to a multiple of 64"
+ ],
+ "torch": "2.5.1+cu124",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "stage": "check",
+ "started": "2026-11-30 08:03:07",
+ "smoke": false,
+ "params": 19272960,
+ "causality": {
+  "causal": true,
+  "uses_input": true,
+  "worst_leak": 0.0,
+  "min_effect": 1.2342710494995117,
+  "logit_scale": 2.612185286117554,
+  "length": 256,
+  "positions": [
+   17,
+   63,
+   100,
+   130,
+   200
+  ]
+ },
+ "data_checks": [
+  "enwik8 train bytes  90,000,000 expected  90,000,000 OK",
+  "enwik8 valid bytes   5,000,000 expected   5,000,000 OK",
+  "enwik8 test  bytes   5,000,000 expected   5,000,000 OK",
+  "enwik8 distinct byte values in first 10M train bytes: 200 (vocab 256)",
+  "recall L=512 random gap: 16 answers/sample, keys/values/distractors disjoint OK",
+  "recall L=512 max gap: 16 answers/sample, keys/values/distractors disjoint OK"
+ ],
+ "seconds": 0.8
+}
